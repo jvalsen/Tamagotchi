@@ -123,6 +123,29 @@ public class Main {
         mostrarEstado();
     }
 
+    private static void dormir() {
+        if (energia >= 10) {
+            System.out.println("No tengo sueño ");
+            return;
+        }
+
+
+        int aumento = 3;
+        if (energia + aumento > 10) {
+            aumento = 10 - energia;
+        }
+        energia += aumento;
+
+
+        saciedad -= 3;
+        if (saciedad < 0) saciedad = 0;
+
+        diversion -= 2;
+        if (diversion < 0) diversion = 0;
+
+        mostrarEstado();
+    }
+
 
 
 

@@ -1,8 +1,12 @@
 package org.example;
 import java.util.Scanner;
 public class Main {
+    private static int saciedad = 6;
+    private static int energia = 6;
+    private static int diversion = 6;
 
     public static void main(String[] args) {
+
         System.out.println("Hola Git");
 
         int opcion;
@@ -38,4 +42,27 @@ public class Main {
 
         return opcion;
     }
+
+    private static void mostrarEstado() {
+        if (saciedad <= 0 || energia <= 0 || diversion <= 0) {
+            System.out.println("Fin del juego");
+            return;
+        }
+
+        if (saciedad <= 4) {
+            System.out.println("Hambriento ");
+        }
+        if (energia <= 4) {
+            System.out.println("Cansado");
+        }
+        if (diversion <= 4) {
+            System.out.println("Triste");
+        }
+        if (saciedad > 5 && energia > 5 && diversion > 5) {
+            System.out.println("Contento");
+        }
+    }
+
+
+
 }

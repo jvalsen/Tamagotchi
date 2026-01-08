@@ -12,6 +12,11 @@ public class Main {
         int opcion;
         do {
             opcion = menuPrincipal();
+
+            switch (opcion){
+                case 1:mostrarEstado();
+                break;
+            }
         } while (opcion != 0);
     }
 

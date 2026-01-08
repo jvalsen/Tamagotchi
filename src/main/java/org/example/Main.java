@@ -13,10 +13,16 @@ public class Main {
         do {
             opcion = menuPrincipal();
 
-            switch (opcion){
-                case 1:mostrarEstado();
-                break;
+            switch (opcion) {
+                case 1:
+                    mostrarEstado();
+                    break;
+                case 2:
+                    comer();
+                    break;
+
             }
+
         } while (opcion != 0);
     }
 
@@ -68,6 +74,25 @@ public class Main {
         }
     }
 
+    private static void comer() {
+        if (saciedad >= 10) {
+            System.out.println("No tengo hambre ");
+            return;
+        }
+
+        // Incrementar saciedad hasta un máximo de 10
+        int aumento = 5;
+        if (saciedad + aumento > 10) {
+            aumento = 10 - saciedad;
+        }
+        saciedad += aumento;
+
+        // Disminuye la diversión en 1, sin bajar de 0
+        diversion -= 1;
+        if (diversion < 0) {
+            diversion = 0;
+        }
+        System.out.println("Saciedad: " + saciedad + ", Diversión: " + diversion);
 
 
 }

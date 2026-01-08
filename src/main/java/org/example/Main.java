@@ -80,19 +80,24 @@ public class Main {
             return;
         }
 
-        // Incrementar saciedad hasta un máximo de 10
-        int aumento = 5;
+
+        int aumento = 3;
         if (saciedad + aumento > 10) {
             aumento = 10 - saciedad;
         }
         saciedad += aumento;
 
-        // Disminuye la diversión en 1, sin bajar de 0
         diversion -= 1;
         if (diversion < 0) {
             diversion = 0;
         }
-        System.out.println("Saciedad: " + saciedad + ", Diversión: " + diversion);
+
+
+
+        mostrarEstado();
+    }
+
+
 
 
 }

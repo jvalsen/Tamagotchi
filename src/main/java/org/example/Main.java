@@ -20,6 +20,9 @@ public class Main {
                 case 2:
                     comer();
                     break;
+                case 3:
+                    jugar();
+                    break;
 
             }
 
@@ -93,6 +96,29 @@ public class Main {
         }
 
 
+
+        mostrarEstado();
+    }
+
+    private static void jugar() {
+        if (diversion >= 10) {
+            System.out.println("Ahora no me apetece jugar ");
+            return;
+        }
+
+
+        int aumento = 3;
+        if (diversion + aumento > 10) {
+            aumento = 10 - diversion;
+        }
+        diversion += aumento;
+
+
+        saciedad -= 1;
+        if (saciedad < 0) saciedad = 0;
+
+        energia -= 1;
+        if (energia < 0) energia = 0;
 
         mostrarEstado();
     }

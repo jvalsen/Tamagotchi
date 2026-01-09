@@ -84,7 +84,7 @@ public class Main {
         }
 
 
-        int aumento = 3;
+        int aumento = 4;
         if (saciedad + aumento > 10) {
             aumento = 10 - saciedad;
         }
@@ -107,17 +107,17 @@ public class Main {
         }
 
 
-        int aumento = 3;
+        int aumento = 5;
         if (diversion + aumento > 10) {
             aumento = 10 - diversion;
         }
         diversion += aumento;
 
 
-        saciedad -= 1;
+        saciedad -= 3;
         if (saciedad < 0) saciedad = 0;
 
-        energia -= 1;
+        energia -= 2;
         if (energia < 0) energia = 0;
 
         mostrarEstado();
@@ -130,17 +130,17 @@ public class Main {
         }
 
 
-        int aumento = 3;
+        int aumento = 4;
         if (energia + aumento > 10) {
             aumento = 10 - energia;
         }
         energia += aumento;
 
 
-        saciedad -= 3;
+        saciedad -= 2;
         if (saciedad < 0) saciedad = 0;
 
-        diversion -= 2;
+        diversion -= 3;
         if (diversion < 0) diversion = 0;
 
         mostrarEstado();

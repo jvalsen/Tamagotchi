@@ -38,6 +38,7 @@ public class Main {
                         "2. Comer\n" +
                         "3. Jugar\n" +
                         "4. Dormir\n" +
+                        "5. Bañarse\n" +
                         "----------------\n" +
                         "0. Salir\n";
 
@@ -145,6 +146,26 @@ public class Main {
 
         mostrarEstado();
     }
+    private static void banarse() {
+        if (energia <= 1) {
+            System.out.println("Estoy demasiado cansado para bañarme.");
+            return;
+        }
+
+
+        diversion += 3;
+        if (diversion > 10) diversion = 10;
+
+        energia -= 2;
+        if (energia < 0) energia = 0;
+
+        saciedad -= 1;
+        if (saciedad < 0) saciedad = 0;
+
+
+        mostrarEstado();
+    }
+
 
 
 
